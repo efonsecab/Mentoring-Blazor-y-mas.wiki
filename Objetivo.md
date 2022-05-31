@@ -1,0 +1,1 @@
+El objetivo de este curso es capacitar a las personas con espiritu emprendedor, en tecnologias tales como Blazor, .NET Maui, y Microsoft Azure.
