@@ -1,8 +1,12 @@
 # Agenda
 * Bievenida
 * Intro profesor y proyectos
-* Reglas del curso
 * Intro estudiantes
+* Reglas del curso
+* Metodologia
+  * Partes emprendimiento y partes tecnicas
+  * Tareas semanales obligatorias
+  * Mucha investigacion de parte de los estudiantes
 * Habilidades vitales a desarrollar
   * Ser autodidacta
   * Estarse actualizando frecuentemente
