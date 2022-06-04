@@ -10,7 +10,7 @@
 * Conocimiento actual estudiantes
 * Intro al emprendimiento
   * Mentalidad emprendedora, positiva
-  * Enfoque investigativo y colaborativo
+  * Enfoque investigativo y colaborativo, validar hipotesis, project funding, encuestas y clientes potenciales.
 * Intro .NET
 * Intro a C#
 * Intro a Visual Studio
