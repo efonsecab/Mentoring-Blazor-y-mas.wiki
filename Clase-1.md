@@ -3,6 +3,12 @@
 * Intro profesor y proyectos
 * Reglas del curso
 * Intro estudiantes
+* Habilidades vitales a desarrollar
+  * Ser autodidacta
+  * Estarse actualizando frecuentemente
+  * Estar probando tecnologias construyendo prototipos propios
+  * Generar aplicaciones y codigo reutlizable
+  * Pensr tanto desde el punto de vista de desarrolladores, como desde el punto de vista de un negocio
 * Intro a GitHub
   * Wiki en GitHub
   * Tareas en GitHub
