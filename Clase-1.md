@@ -7,3 +7,12 @@
   * Wiki en GitHub
   * Tareas en GitHub
   * Dicusiones en GitHub
+* Conocimiento actual estudiantes
+* Intro al emprendimiento
+  * Mentalidad emprendedora, positiva
+  * Enfoque investigativo y colaborativo
+* Intro .NET
+* Intro a C#
+* Intro a Visual Studio
+  * Tipos de Proyecto
+* Discusion: Requisitos para crear proyectos propios
