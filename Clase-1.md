@@ -8,7 +8,7 @@
   * Estarse actualizando frecuentemente
   * Estar probando tecnologias construyendo prototipos propios
   * Generar aplicaciones y codigo reutlizable
-  * Pensr tanto desde el punto de vista de desarrolladores, como desde el punto de vista de un negocio
+  * Pensar tanto desde el punto de vista de desarrolladores, asi como desde el punto de vista de un negocio
 * Intro a GitHub
   * Wiki en GitHub
   * Tareas en GitHub
