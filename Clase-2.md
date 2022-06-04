@@ -10,6 +10,7 @@
     * CoFoundersLab
     * Founder Institute
   * Proyectos Open Source
+* Avanzando mientras se encuentra Co-Founder
 ## Parte Tecnica
 * Tipos de Proyectos en Visual Studio
 * Creacion de Proyecto de consola simple
