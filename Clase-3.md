@@ -1,8 +1,12 @@
 # Agenda
 ## Parte Tecnica
+ * Consejos a estudiantes
+   * Siempre explorar todo lo que tienen los proyectos de las plantillas base
  * Creando proyectos Blazor Server
-   * Con Startup.cs
+   * Sin Top Level Statements
+     * Archivo Program.cs
    * Con Top Level Statemets
+     * Archivo Program.cs
    * Arquitetura de components
    * Pagina Host
    * Folder Shared
