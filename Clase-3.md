@@ -12,3 +12,11 @@
   * Proyectos Open Source
 * Avanzando mientras se encuentra Co-Founder
 ## Parte Tecnica
+ * Creando proyectos Blazor Server
+   * Con Startup.cs
+   * Con Top Level Statemets
+   * Arquitetura de components
+   * Pagina Host
+   * Folder Shared
+   * Folder Pages
+   * Archivo .csproj
