@@ -1,5 +1,14 @@
 # Agenda
 * Exposiciones Tarea 2: https://github.com/efonsecab/Mentoring-Blazor-y-mas/issues/4
 ## Parte Emprendimiento
-* Project Funding.
+* Como conseguir aliados?
+  * Grupos de Redes Sociales
+    * Facebook
+    * LinkedIn
+  * Sitios de emprendimiento
+    * YC Co-Founder Matching Platform
+    * CoFoundersLab
+    * Founder Institute
+  * Proyectos Open Source
+* Avanzando mientras se encuentra Co-Founder
 ## Parte Tecnica
