@@ -12,6 +12,11 @@
    * Folder Shared
    * Folder Pages
    * Archivo .csproj
+   * Componentes y Best Practices
+     * Proyecto separado
+     * Agnosticos
+     * Isolated CSS
+     * Isolated Javascript y tecnica de modulos
 * Exposiciones Tarea 2: https://github.com/efonsecab/Mentoring-Blazor-y-mas/issues/4
 ## Parte Emprendimiento
 * Como conseguir aliados?
