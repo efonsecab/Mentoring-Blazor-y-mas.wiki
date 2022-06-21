@@ -2,6 +2,7 @@
 ## Parte Tecnica
  * Consejos a estudiantes
    * Siempre explorar todo lo que tienen los proyectos de las plantillas base
+   * No se queden solo con lo que aprenden en el trabajo
  * Creando proyectos Blazor Server
    * Sin Top Level Statements
      * Archivo Program.cs
